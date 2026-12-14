@@ -26,6 +26,15 @@ It is bright. It is sharp. It is not here to whisper.
 
 <img src="https://raw.githubusercontent.com/monapdx/Electrocution/refs/heads/main/assets/table.gif">
 
+## Version 2.0.0 — High Voltage Update
+
+- Native light and dark appearances (After Dark).
+- Expanded workspace, controls, Canvas and Bases styling.
+- Optional Style Settings controls for accent, borders, shadows and heading capitalization.
+- Improved heading hierarchy, syntax highlighting, selector isolation, mobile layout and reduced-motion support.
+
+This branch is a preview pending visual testing in Obsidian. Existing screenshots depict the original appearance.
+
 ## Features
 
 - Bold neo-brutalist headings with heavy borders and offset shadows
